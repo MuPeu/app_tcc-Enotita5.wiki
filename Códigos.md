@@ -1,5 +1,4 @@
 <header>
-  <h1><strong>Códigos</strong></h1>
   <nav>
     <ul>
       <li><a href="https://github.com/MuPeu/app_tcc-Enotita5/wiki/">Home</a></li>
