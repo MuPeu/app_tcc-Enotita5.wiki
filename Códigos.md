@@ -2,10 +2,10 @@
   <h1><strong>Códigos</strong></h1>
   <nav>
     <ul>
-      <li><a href="Home.html">Home</a></li>
-      <li><a href="Codigos.html">Códigos</a></li>
-      <li><a href="Imagens.html">Imagens</a></li>
-      <li><a href="Video.html">Vídeo</a></li>
+      <li><a href="https://github.com/MuPeu/app_tcc-Enotita5/wiki/">Home</a></li>
+      <li><a href="https://github.com/MuPeu/app_tcc-Enotita5/wiki/C%C3%B3digos">Códigos</a></li>
+      <li><a href="">Imagens</a></li>
+      <li><a href="">Vídeo</a></li>
     </ul>
   </nav>
 </header>
