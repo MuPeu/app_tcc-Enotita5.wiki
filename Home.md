@@ -1,36 +1,32 @@
-<header>
-  <h1><strong>App - Portas de Ferga</strong></h1>
-  <nav>
-    <ul>
-      <li><a href="https://github.com/MuPeu/app_tcc-Enotita5/wiki/">Home</a></li>
-      <li><a href="https://github.com/MuPeu/app_tcc-Enotita5/wiki/C%C3%B3digos">Códigos</a></li>
-      <li><a href="">Imagens</a></li>
-      <li><a href="">Vídeo</a></li>
-    </ul>
-  </nav>
-  <section>
-    <h2>Integrantes</h2>
-    <ul>
-      <li>Gustavo da Silva Rezende</li>
-      <li>João Paulo B.P. de Carvalho Filho</li>
-      <li>Lucas Soares de Araujo</li>
-      <li>Matheus Henrique Galindo Campos</li>
-      <li>Murilo Rangel de França</li>
-    </ul>
-  </section>
-</header>
-<main>
-  <section>
-    <h2>Bem-vindo à Wiki</h2>
-    <p>Esta Wiki documenta toda a produção do projeto <strong>Enotita5</strong>, incluindo códigos, imagens, vídeos e explicações gerais do funcionamento.</p>
-  </section>
-  <section>
-    <h2>O que você encontra aqui:</h2>
-    <ul>
-      <li>Resumo do projeto</li>
-      <li>Exemplos de código</li>
-      <li>Galeria de imagens</li>
-      <li>Vídeo de apresentação</li>
-    </ul>
-  </section>
-</main>
+<h1 align=center>App – Portas de Ferga</h1>
+
+<p>Bem-vindo à Wiki oficial do projeto <strong>Portas de Ferga</strong>.</p>
+<p>Este espaço documenta todo o desenvolvimento do aplicativo, incluindo sua proposta, estrutura, funcionamento técnico e explicações detalhadas sobre cada parte do código.</p>
+
+<hr>
+
+<h2>🔧 Objetivo do Projeto</h2>
+<p>O aplicativo <strong>Portas de Ferga</strong> foi desenvolvido como um projeto escolar com foco em <strong>navegação, responsividade, organização visual e uso de componentes reutilizáveis no Flutter</strong>.</p>
+<p>Ele apresenta quatro "fases", acessadas pela tela inicial, funcionando como um mini-aplicativo educativo e demonstrativo.</p>
+
+<hr>
+
+<h2>📚 O que você encontra nesta Wiki</h2>
+<ul>
+  <li>Descrição Geral do Aplicativo</li>
+  <li>Explicação do Funcionamento das Telas</li>
+  <li>Detalhamento das Pastas e Arquivos</li>
+  <li>Explicação dos Widgets Personalizados</li>
+  <li>Conceitos de Flutter Utilizados</li>
+</ul>
+
+<hr>
+
+<h2>👥 Integrantes</h2>
+<ul>
+  <li>Gustavo da Silva Rezende</li>
+  <li>João Paulo B.P. de Carvalho Filho</li>
+  <li>Lucas Soares de Araujo</li>
+  <li>Matheus Henrique Galindo Campos</li>
+  <li>Murilo Rangel de França</li>
+</ul>
